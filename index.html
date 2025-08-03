@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rize Plus Subscription</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="https://cdn.discordapp.com/attachments/1392277303203201176/1392277328003989546/Rize_Bottom_Banner.png" alt="Rize Bot Logo">
+            <h1 id="title">Rize Plus Subscription</h1>
+        </div>
+        
+        <!-- Subscribe Message -->
+        <div id="subscribe-message">
+            <h2>🚀 Upgrade to Rize Plus</h2>
+            <p>Unlock premium features for your Discord server with Rize Plus!</p>
+            
+            <div class="price-box">
+                <div class="price">$4.99/month</div>
+                <p>Cancel anytime • Secure payment with Stripe</p>
+            </div>
+            
+            <div class="features">
+                <h3>What You Get:</h3>
+                <ul>
+                    <li>🔹 Auto Role - Up to 3 roles (instead of just 2)</li>
+                    <li>🔹 Priority support</li>
+                    <li>🔹 Early access to new features</li>
+                    <li>🔹 Advanced moderation tools</li>
+                    <li>🔹 Extended logging features</li>
+                    <li>🔹 Custom bot branding options</li>
+                    <li>🔹 And much more coming soon!</li>
+                </ul>
+            </div>
+            
+            <div id="payment-form">
+                <a href="#" id="stripe-link" class="button">Subscribe Now</a>
+                <p style="font-size: 0.9em; color: #b9bbbe;">Powered by Stripe • Your payment is secure</p>
+            </div>
+        </div>
+        
+        <div class="divider"></div>
+        
+        <a href="https://discord.com/channels/@me" class="button secondary">Return to Discord</a>
+        <a href="mailto:support@example.com" class="button secondary">Contact Support</a>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const guildId = urlParams.get('guild_id');
+            
+            if (!guildId) {
+                document.getElementById('subscribe-message').innerHTML = `
+                    <h2 class="error">⚠️ Invalid Link</h2>
+                    <p class="error">This subscription link appears to be invalid or expired.</p>
+                    <p>Please try the subscription process again from Discord using the <code>/rizeplus subscribe</code> command.</p>
+                `;
+                return;
+            }
+            
+            // Update the Stripe link with the guild ID
+            const stripeLink = document.getElementById('stripe-link');
+            // You'll replace this with your actual Stripe payment link
+            stripeLink.href = `https://buy.stripe.com/your-payment-link?client_reference_id=${guildId}`;
+        });
+    </script>
+</body>
+</html>
