@@ -3,70 +3,181 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rize Plus Subscription</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Rize - Discord Bot</title>
+    <style>
+        /* Extracted and simplified styles from the provided code */
+        html, body {
+            background: rgb(0, 0, 0);
+            color: rgb(255, 255, 255);
+            font-family: 'Inter Variable', sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+        }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+        /* Add more styles as needed from the framer classes */
+        /* For brevity, I'm simplifying. In a real scenario, extract all CSS. */
+        .framer-J2Erm {
+            min-height: 100vh;
+            width: auto;
+        }
+        /* Navigation */
+        .framer-1gxmqyp {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+        }
+        /* Hero */
+        .framer-1iavkf6 {
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: rgb(255, 162, 65);
+            font-size: 40px;
+        }
+        /* Stats */
+        .framer-1je7xu7 {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+        }
+        h3 {
+            color: rgb(255, 162, 65);
+            font-size: 64px;
+        }
+        /* CTA */
+        .framer-9x57hl {
+            text-align: center;
+            padding: 50px;
+            border: 1px solid rgb(255, 255, 255);
+        }
+        /* Features */
+        .framer-1q06ff5 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            padding: 50px;
+        }
+        /* Quote */
+        .framer-caqtv6 {
+            text-align: center;
+            padding: 50px;
+        }
+        /* FAQ */
+        .framer-1st9f94 {
+            padding: 50px;
+        }
+        /* Footer */
+        .framer-phnbhq {
+            display: flex;
+            justify-content: space-around;
+            padding: 50px;
+            border-top: 1px solid rgb(255, 255, 255);
+        }
+        /* Responsive breakpoints */
+        @media (min-width: 1200px) {
+            /* Desktop styles */
+        }
+        @media (min-width: 810px) and (max-width: 1199px) {
+            /* Tablet styles */
+            h1 { font-size: 32px; }
+        }
+        @media (max-width: 809px) {
+            /* Mobile styles */
+            h1 { font-size: 24px; }
+            .framer-1je7xu7 { flex-direction: column; }
+            .framer-1q06ff5 { grid-template-columns: 1fr; }
+        }
+    </style>
 </head>
 <body>
-    <div class="container">
-        <div class="header">
-            <img src="https://cdn.discordapp.com/attachments/1392277303203201176/1392277328003989546/Rize_Bottom_Banner.png" alt="Rize Bot Logo">
-            <h1 id="title">Rize Plus Subscription</h1>
-        </div>
-        
-        <!-- Subscribe Message -->
-        <div id="subscribe-message">
-            <h2>🚀 Upgrade to Rize Plus</h2>
-            <p>Unlock premium features for your Discord server with Rize Plus!</p>
-            
-            <div class="price-box">
-                <div class="price">$4.99/month</div>
-                <p>Cancel anytime • Secure payment with Stripe</p>
+    <div id="main" class="framer-J2Erm">
+        <div class="framer-1gxmqyp" data-framer-name="Navigation">
+            <div class="framer-ytbc8y">
+                <img src="https://framerusercontent.com/images/gw3XoBOnQfhc2qBI7ofq7aHb7Z0.png" alt="Logo" style="width: 50px; height: 50px;">
             </div>
-            
-            <div class="features">
-                <h3>What You Get:</h3>
-                <ul>
-                    <li>🔹 Auto Role - Up to 3 roles (instead of just 2)</li>
-                    <li>🔹 Priority support</li>
-                    <li>🔹 Early access to new features</li>
-                    <li>🔹 Advanced moderation tools</li>
-                    <li>🔹 Extended logging features</li>
-                    <li>🔹 Custom bot branding options</li>
-                    <li>🔹 And much more coming soon!</li>
-                </ul>
-            </div>
-            
-            <div id="payment-form">
-                <a href="#" id="stripe-link" class="button">Subscribe Now</a>
-                <p style="font-size: 0.9em; color: #b9bbbe;">Powered by Stripe • Your payment is secure</p>
+            <div class="framer-mqhi59" data-framer-name="Spacer"></div>
+            <a class="framer-trugw4" href="https://discord.com/oauth2/authorize?client_id=1391924556700061756" target="_blank" rel="noopener">
+                <p>Invite Rize</p>
+            </a>
+            <div class="framer-1l1j7p7">
+                <p style="color: rgb(255, 162, 65);">Docs</p>
             </div>
         </div>
-        
-        <div class="divider"></div>
-        
-        <a href="https://discord.com/channels/@me" class="button secondary">Return to Discord</a>
-        <a href="mailto:support@example.com" class="button secondary">Contact Support</a>
+        <div class="framer-1iavkf6">
+            <h1>Meet Rize.</h1>
+            <h1 style="color: rgb(119, 119, 119);">Upgrade your server, effortlessly.</h1>
+        </div>
+        <div class="framer-1je7xu7">
+            <div>
+                <h3>2</h3>
+                <h3>Servers</h3>
+            </div>
+            <div>
+                <h3>1</h3>
+                <h3>Commands</h3>
+            </div>
+        </div>
+        <div class="framer-9x57hl">
+            <h2>Start with Rize today.</h2>
+            <p>Tired of long outages? Switch or use Rize as we give unnecessary notice of upcoming outages and make them as short as possible.</p>
+            <a href="https://discord.com/oauth2/authorize?client_id=1391924556700061756" target="_blank" rel="noopener">
+                <p>Invite Bot</p>
+            </a>
+        </div>
+        <div class="framer-1q06ff5">
+            <!-- Features with icons (use SVGs or images) -->
+            <div>Fast Setup</div>
+            <div>Easy To Use</div>
+            <div>Commands</div>
+            <div>Plugins</div>
+        </div>
+        <div class="framer-caqtv6">
+            <h2>“Future Review”</h2>
+            <p>Future Customer</p>
+        </div>
+        <div class="framer-1st9f94">
+            <!-- FAQ accordion (use details/summary for simple accordion) -->
+            <details>
+                <summary>How do I invite Rize to my server?</summary>
+                <p>Click the 'Invite Rize' button and follow the Discord prompts to add it to your server.</p>
+            </details>
+            <details>
+                <summary>Is Rize safe to use?</summary>
+                <p>Yes, Rize uses Discord's API securely and doesn't access or store personal data.</p>
+            </details>
+            <details>
+                <summary>Where can I get support?</summary>
+                <p>Join our Discord community or check the documentation for help.</p>
+            </details>
+        </div>
+        <div class="framer-phnbhq" data-framer-name="Footer">
+            <div>
+                <img src="https://framerusercontent.com/images/gw3XoBOnQfhc2qBI7ofq7aHb7Z0.png" alt="Footer Logo">
+            </div>
+            <div>
+                <p>Plugins</p>
+                <p>Welcome Message</p>
+                <p>Auto Role</p>
+            </div>
+            <div>
+                <p>Resources</p>
+                <p>Docs</p>
+                <p>Status</p>
+                <p>Support</p>
+            </div>
+            <div>
+                <p>Community</p>
+                <p>Discord</p>
+                <p>Twitter</p>
+                <p>GitHub</p>
+            </div>
+        </div>
     </div>
-
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const urlParams = new URLSearchParams(window.location.search);
-            const guildId = urlParams.get('guild_id');
-            
-            if (!guildId) {
-                document.getElementById('subscribe-message').innerHTML = `
-                    <h2 class="error">⚠️ Invalid Link</h2>
-                    <p class="error">This subscription link appears to be invalid or expired.</p>
-                    <p>Please try the subscription process again from Discord using the <code>/rizeplus subscribe</code> command.</p>
-                `;
-                return;
-            }
-            
-            // Update the Stripe link with the guild ID
-            const stripeLink = document.getElementById('stripe-link');
-            // You'll replace this with your actual Stripe payment link
-            stripeLink.href = `https://buy.stripe.com/your-payment-link?client_reference_id=${guildId}`;
-        });
-    </script>
+    <!-- Simplified without Framer scripts; add JS if needed for interactions -->
 </body>
 </html>
